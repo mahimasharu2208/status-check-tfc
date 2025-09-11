@@ -24,7 +24,7 @@ resource "aws_s3_bucket" "demo_bucket" {
 }
 
 resource "aws_dynamodb_table" "demo_table" {
-  name         = "tfc-demo-table"
+  name         = "tfc-demo-table-new"
   billing_mode = "PAY_PER_REQUEST"
   hash_key     = "id"
 
