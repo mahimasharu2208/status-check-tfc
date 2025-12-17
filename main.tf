@@ -21,3 +21,15 @@ resource "random_pet" "example" {
   length    = 2
   separator = "-"
 }
+provider "aws" {
+  region = "us-east-1"
+}
+
+resource "aws_s3_bucket" "example" {
+  bucket = "my-unique-demo-bucket-12345"
+
+  tags = {
+    Name        = "example-bucket"
+    Environment = "dev"
+  }
+}
